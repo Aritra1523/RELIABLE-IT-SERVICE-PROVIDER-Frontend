@@ -44,7 +44,7 @@ export default function ForgotPasswordPage() {
             </div>
             <h2 className="mt-4 text-lg font-semibold text-slate-900">Check your inbox</h2>
             <p className="mt-1.5 text-sm text-slate-500">
-              If an AgencyFlow account matches that email, we&apos;ve sent password reset instructions.
+              If an BEESIDE account matches that email, we&apos;ve sent password reset instructions.
             </p>
             <Link href="/login" className="mt-6 inline-block">
               <Button variant="secondary" size="sm">
@@ -60,7 +60,7 @@ export default function ForgotPasswordPage() {
               Enter your account email and we&apos;ll send you a secure reset link.
             </p>
             <form onSubmit={handleSubmit(onSubmit)} className="mt-6 space-y-4" noValidate>
-              <Input label="Email address" type="email" placeholder="you@agencyflow.io" error={errors.email?.message} {...register("email")} />
+              <Input label="Email address" type="email" placeholder="you@BEESIDE.io" error={errors.email?.message} {...register("email")} />
               <Button type="submit" size="lg" className="w-full" isLoading={isSubmitting}>
                 Send Reset Link
               </Button>

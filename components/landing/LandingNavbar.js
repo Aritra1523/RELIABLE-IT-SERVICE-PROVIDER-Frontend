@@ -22,7 +22,7 @@ export function LandingNavbar() {
           <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-600 text-white shadow-sm">
             <Layers className="h-4 w-4" />
           </div>
-          <span className="text-base font-semibold tracking-tight text-slate-900">AgencyFlow</span>
+          <span className="text-base font-semibold tracking-tight text-slate-900">BEESIDE</span>
         </Link>
 
         <nav className="hidden items-center gap-7 md:flex">

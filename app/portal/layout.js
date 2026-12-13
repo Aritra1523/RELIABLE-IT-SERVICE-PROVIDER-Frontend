@@ -37,7 +37,7 @@ function PortalChrome({ children }) {
               <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-600 text-white">
                 <Layers className="h-4 w-4" />
               </div>
-              <span className="text-base font-semibold tracking-tight text-slate-900">AgencyFlow</span>
+              <span className="text-base font-semibold tracking-tight text-slate-900">BEESIDE</span>
             </Link>
             <Badge tone="success">Client Portal</Badge>
           </div>

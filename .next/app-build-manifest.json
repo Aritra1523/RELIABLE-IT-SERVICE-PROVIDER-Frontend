@@ -31,10 +31,10 @@
       "static/chunks/main-app.js",
       "static/chunks/app/(dashboard)/layout.js"
     ],
-    "/(dashboard)/leads/page": [
+    "/(auth)/forgot-password/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/(dashboard)/leads/page.js"
+      "static/chunks/app/(auth)/forgot-password/page.js"
     ]
   }
 }

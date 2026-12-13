@@ -74,7 +74,7 @@ export default function ClientPortalPage() {
 
   const handleDocDownload = (doc) => {
     const blob = new Blob(
-      [`AgencyFlow Approved Deliverable\nDocument: ${doc.name}\nSize: ${doc.size}\nSource: ${doc.url}\n`],
+      [`BEESIDE Approved Deliverable\nDocument: ${doc.name}\nSize: ${doc.size}\nSource: ${doc.url}\n`],
       { type: "text/plain;charset=utf-8" }
     );
     const url = URL.createObjectURL(blob);

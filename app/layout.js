@@ -11,8 +11,8 @@ const inter = Inter({
 
 export const metadata = {
   title: {
-    default: "AgencyFlow | IT Agency Business Management Platform",
-    template: "%s | AgencyFlow",
+    default: "BEESIDE | IT Agency Business Management Platform",
+    template: "%s | BEESIDE",
   },
   description:
     "All-in-one CRM, project delivery, task tracking, and client portal built for modern IT agencies and software startups.",

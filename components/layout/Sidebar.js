@@ -48,7 +48,7 @@ export function Sidebar() {
             <Layers className="h-4 w-4" />
           </div>
           <div className="leading-tight">
-            <span className="block text-sm font-semibold tracking-tight">AgencyFlow</span>
+            <span className="block text-sm font-semibold tracking-tight">BEESIDE</span>
             <span className="block text-[10px] font-medium uppercase tracking-wider text-slate-400">Workspace</span>
           </div>
         </Link>

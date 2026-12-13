@@ -1,8 +1,8 @@
-// File: E:\agencyflow-fullstack\agencyflow\client\app\(dashboard)\leads\page.js
-import * as entry from '../../../../../app/(dashboard)/leads/page.js'
+// File: E:\agencyflow-fullstack\agencyflow\client\app\(auth)\forgot-password\page.js
+import * as entry from '../../../../../app/(auth)/forgot-password/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
-type TEntry = typeof import('../../../../../app/(dashboard)/leads/page.js')
+type TEntry = typeof import('../../../../../app/(auth)/forgot-password/page.js')
 
 // Check that the entry is a valid entry
 checkFields<Diff<{

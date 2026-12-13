@@ -9,7 +9,7 @@ export default function AuthLayout({ children }) {
           <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-600">
             <Layers className="h-5 w-5" />
           </div>
-          <span className="text-lg font-semibold tracking-tight">AgencyFlow</span>
+          <span className="text-lg font-semibold tracking-tight">BEESIDE</span>
         </Link>
 
         <div className="max-w-md space-y-4">
@@ -25,7 +25,7 @@ export default function AuthLayout({ children }) {
           </div>
         </div>
 
-        <p className="text-xs text-slate-500">&copy; {new Date().getFullYear()} AgencyFlow Platform</p>
+        <p className="text-xs text-slate-500">&copy; {new Date().getFullYear()} BEESIDE Platform</p>
       </div>
 
       <div className="flex flex-col items-center justify-center bg-slate-50 px-4 py-12 sm:px-8 lg:col-span-7">
@@ -33,7 +33,7 @@ export default function AuthLayout({ children }) {
           <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-600 text-white">
             <Layers className="h-4 w-4" />
           </div>
-          <span className="text-base font-semibold text-slate-900">AgencyFlow</span>
+          <span className="text-base font-semibold text-slate-900">BEESIDE</span>
         </Link>
         <div className="w-full max-w-md">{children}</div>
       </div>

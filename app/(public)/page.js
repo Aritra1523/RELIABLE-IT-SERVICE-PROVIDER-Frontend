@@ -18,7 +18,7 @@ import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
 
 export const metadata = {
-  title: "AgencyFlow — Run Your IT Agency From Lead to Launch",
+  title: "BEESIDE — Run Your IT Agency From Lead to Launch",
   description:
     "Unify CRM lead pipelines, client management, milestone tracking, developer tasks, and client portals in one clean platform built for software agencies.",
 };
@@ -61,7 +61,7 @@ export default function LandingPage() {
               Run your IT agency from <span className="text-brand-600">first enquiry</span> to final launch.
             </h1>
             <p className="mt-6 text-base leading-relaxed text-slate-600 sm:text-lg">
-              AgencyFlow replaces messy spreadsheets and bloated enterprise CRMs with one focused workspace for lead pipelines, client projects, developer tasks, and client portals.
+              BEESIDE replaces messy spreadsheets and bloated enterprise CRMs with one focused workspace for lead pipelines, client projects, developer tasks, and client portals.
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Link href="/login">
@@ -88,7 +88,7 @@ export default function LandingPage() {
                   <span className="h-2.5 w-2.5 rounded-full bg-slate-300" />
                 </div>
                 <div className="rounded-md bg-slate-100 px-3 py-1 text-[11px] font-medium text-slate-500">
-                  app.agencyflow.io/dashboard
+                  app.BEESIDE.io/dashboard
                 </div>
                 <div className="w-12" />
               </div>
@@ -99,7 +99,7 @@ export default function LandingPage() {
                     <span className="flex h-6 w-6 items-center justify-center rounded bg-brand-600">
                       <Layers className="h-3.5 w-3.5" />
                     </span>
-                    AgencyFlow
+                    BEESIDE
                   </div>
                   <div className="mt-6 space-y-1.5 text-xs">
                     {["Dashboard", "Leads CRM", "Clients", "Projects", "Tasks", "Team", "Reports"].map((item, idx) => (
@@ -259,7 +259,7 @@ export default function LandingPage() {
               <div className="mb-6">
                 <h3 className="text-xl font-semibold text-slate-900">Start a Project Enquiry</h3>
                 <p className="mt-1 text-sm text-slate-600">
-                  Submit your requirements below—entries are saved live into AgencyFlow&apos;s MongoDB Lead CRM and trigger instant manager notifications.
+                  Submit your requirements below—entries are saved live into BEESIDE&apos;s MongoDB Lead CRM and trigger instant manager notifications.
                 </p>
               </div>
               <EnquiryForm />
@@ -274,9 +274,9 @@ export default function LandingPage() {
             <div className="flex h-7 w-7 items-center justify-center rounded-md bg-brand-600">
               <Layers className="h-4 w-4" />
             </div>
-            <span className="text-sm font-semibold">AgencyFlow</span>
+            <span className="text-sm font-semibold">BEESIDE</span>
           </div>
-          <p className="text-xs text-slate-400">&copy; {new Date().getFullYear()} AgencyFlow. IT Agency Business Management Platform.</p>
+          <p className="text-xs text-slate-400">&copy; {new Date().getFullYear()} BEESIDE. IT Agency Business Management Platform.</p>
           <div className="flex items-center gap-5 text-xs">
             <a href="#features" className="hover:text-white">Features</a>
             <a href="#enquiry" className="hover:text-white">Contact</a>

@@ -58,7 +58,7 @@ export function EnquiryForm() {
         <CheckCircle2 className="h-10 w-10 text-emerald-600" />
         <h3 className="mt-3 text-lg font-semibold text-slate-900">Thank you for reaching out</h3>
         <p className="mt-1.5 max-w-sm text-sm text-slate-600">
-          Your project brief has been saved directly into AgencyFlow&apos;s Lead CRM. An account manager will contact you shortly.
+          Your project brief has been saved directly into BEESIDE&apos;s Lead CRM. An account manager will contact you shortly.
         </p>
         <Button variant="secondary" size="sm" className="mt-5" onClick={() => setSubmitted(false)}>
           Send another enquiry

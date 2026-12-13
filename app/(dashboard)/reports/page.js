@@ -54,7 +54,7 @@ export default function ReportsPage() {
   const { summary, charts, tables } = data;
 
   const exportProjectsCsv = () => {
-    downloadCSV("agencyflow-projects-report", tables.projects, [
+    downloadCSV("BEESIDE-projects-report", tables.projects, [
       { label: "Project Name", accessor: "name" },
       { label: "Client", accessor: (r) => r.client?.companyName || "" },
       { label: "Manager", accessor: (r) => r.manager?.name || "" },
@@ -67,7 +67,7 @@ export default function ReportsPage() {
   };
 
   const exportLeadsCsv = () => {
-    downloadCSV("agencyflow-leads-report", tables.leads, [
+    downloadCSV("BEESIDE-leads-report", tables.leads, [
       { label: "Name", accessor: "name" },
       { label: "Company", accessor: "company" },
       { label: "Service", accessor: "requiredService" },
@@ -80,7 +80,7 @@ export default function ReportsPage() {
   };
 
   const exportClientsCsv = () => {
-    downloadCSV("agencyflow-clients-report", tables.clients, [
+    downloadCSV("BEESIDE-clients-report", tables.clients, [
       { label: "Company", accessor: "companyName" },
       { label: "Contact", accessor: "name" },
       { label: "Email", accessor: "email" },
@@ -92,7 +92,7 @@ export default function ReportsPage() {
   };
 
   const exportWorkloadCsv = () => {
-    downloadCSV("agencyflow-team-workload", tables.teamWorkload, [
+    downloadCSV("BEESIDE-team-workload", tables.teamWorkload, [
       { label: "Employee", accessor: "name" },
       { label: "Department", accessor: "department" },
       { label: "Role", accessor: "role" },
